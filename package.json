@@ -1,0 +1,9 @@
+{
+  "name": "socket-bugbounty-public-z4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dummy public repository for Socket Security bug bounty testing. Do not install dependencies.",
+  "dependencies": {
+    "lodahs": "0.0.1-security"
+  }
+}
